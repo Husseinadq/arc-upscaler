@@ -15,13 +15,6 @@ build/
 *.xml
 *.onnx
 
-# Output directories
-enhanced_output/
-ahmad/
-ahmad_enhanced/
-hdr_enhanced/
-super_enhanced/
-newfolder/
 
 # Images (input/output)
 *.png

@@ -25,7 +25,7 @@ Enhance your images to 4x resolution using the Real-ESRGAN model, optimized to r
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/arc-upscaler.git
+git clone https://github.com/husseinadq/arc-upscaler.git
 cd arc-upscaler
 
 # Create virtual environment
