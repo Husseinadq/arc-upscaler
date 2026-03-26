@@ -1,0 +1,44 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Model files (large, download separately)
+*.pth
+*.pb
+*.bin
+*.xml
+*.onnx
+
+# Output directories
+enhanced_output/
+ahmad/
+ahmad_enhanced/
+hdr_enhanced/
+super_enhanced/
+newfolder/
+
+# Images (input/output)
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.webp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive files
+send_sms.py
